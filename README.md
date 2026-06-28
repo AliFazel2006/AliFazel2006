@@ -5,9 +5,9 @@ Computer Science student at the University of Isfahan.
 ## Interests
 
 - Mathematics
-- C++
-- Algorithms
+- - Algorithms
 - Data Structures
+- C++
 - Artificial Intelligence
 
 ## Currently Learning
